@@ -1,4 +1,4 @@
-I work on data and AI at Nationwide Building Society, mostly in Databricks. The job is helping people ask questions of their data and get an answer that's actually right. The second part takes longer.
+I work on data and AI at NBS, mostly in Databricks. The job is helping people ask questions of their data and get an answer that's actually right. The second part takes longer.
 
 ### Things I've built
 
