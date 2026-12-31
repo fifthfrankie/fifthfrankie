@@ -5,7 +5,7 @@ I work on data and AI at NBS, mostly in Databricks. The job is helping people as
 - **[Bloodrow](https://github.com/fifthfrankie/bloodrow)**: a small SQL database written from scratch in Blood, a language that was a few weeks old at the time. It's checked against SQLite at every step, and the benchmarks include the ones it loses. Please don't put real data in it.
 - **[Halfspace](https://github.com/fifthfrankie/halfspace)**: football stats, quizzes and a card game, all from one DuckDB file. It started as a few tables. [Stats](https://halfspace.frankieseabrook.com) · [Cards](https://cards.frankieseabrook.com)
 - **[Roughhouse](https://github.com/fifthfrankie/roughhouse)**: 27 web components you can grab, rip and throw. Made for AI to use, so that not every site ends up as three cards and a gradient.
-- **[My website](https://frankieseabrook.com)**: one page, no scrolling. It used to be a blog. [Source](https://github.com/fifthfrankie/frankieseabrook.com)
+- **[My website](https://frankieseabrook.com)**: one page, no scrolling. It used to be a blog. It might be again. [Source](https://github.com/fifthfrankie/frankieseabrook.com)
 
 ### Small fixes to other people's things
 
